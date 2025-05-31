@@ -1,0 +1,1 @@
+O Feedback Hero é uma aplicação back-end desenvolvida com Java e Spring com o objetivo de coletar e validar feedbacks de usuários de uma aplicação ou serviço. Ele faz parte de uma aplicação maior, integrado com uma aplicação web front-end. Use este wiki para encontrar documentação sobre configuração, uso, desenvolvimento e mais.
