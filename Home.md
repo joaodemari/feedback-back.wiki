@@ -8,7 +8,7 @@ Este projeto é um serviço de backend criado com Java e Spring Boot. Ele foi pr
 
 - [Getting Started](Getting-Started)
 - [Usage](Usage)
-- [API Reference](API-Reference)
+- [Endpoints](Endpoints)
 - [Contributing](Contributing)
 - [FAQ](FAQ)
 - [CREATIVE PROCESS](Creative-Process)
