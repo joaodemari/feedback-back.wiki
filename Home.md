@@ -10,5 +10,4 @@ Este projeto é um serviço de backend criado com Java e Spring Boot. Ele foi pr
 - [Usage](Usage)
 - [Endpoints](Endpoints)
 - [Contributing](Contributing)
-- [FAQ](FAQ)
 - [CREATIVE PROCESS](Creative-Process)
