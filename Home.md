@@ -1,8 +1,8 @@
 # Feedback Hero 
 
-Welcome to the **Feedback Hero** project wiki!
+Bem-vindo à wiki do projeto **Feedback Hero**!
 
-This project is a backend service built with Java and Spring Boot. It is designed to provide feedback-related functionalities as part of a larger system.
+Este projeto é um serviço de backend criado com Java e Spring Boot. Ele foi projetado para fornecer funcionalidades relacionadas ao feedback como parte de um sistema maior.
 
 ## Main Sections
 
