@@ -7,7 +7,5 @@ Este projeto é um serviço de backend criado com Java e Spring Boot. Ele foi pr
 ## Main Sections
 
 - [Visão Geral](Visão-Geral)
-- [Usage](Usage)
+- [Inicialização](Inicialização)
 - [Endpoints](Endpoints)
-- [Contributing](Contributing)
-- [CREATIVE PROCESS](Creative-Process)
